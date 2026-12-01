@@ -1,35 +1,38 @@
 # 👋 Olá, eu sou André Lucas
 
-**Analista de Dados**
+**Dados, Qualidade de Dados e Aplicações com IA Generativa**
 
-Graduado em Marketing pela UNIBRA e estudante de Técnico em Informática para Internet pelo SENAI. Atualmente desenvolvo conhecimentos em Análise de Dados, com foco em SQL, Python e visualização de dados, enquanto também aprofundo meus conhecimentos em desenvolvimento de software.
+Graduado em Marketing pela UNIBRA e estudante do curso Técnico em Informática para Internet pelo SENAI. Concluindo a Residência em Dados e Inteligência Artificial (Deloitte, SENAI e Porto Digital), com foco prático no desenvolvimento de pipelines em Python, integração com LLMs, regras determinísticas de negócio, observabilidade e governança de dados (LGPD).
 
-## 📊 Dados & Analytics
+## 🤖 IA Generativa & Backend
 
-SQL • Python • Power BI • Excel • Pandas
+Python • FastAPI • Gemini API • Engenharia de Prompts • Pydantic • HTTPX • APIs REST
 
-## 💻 Desenvolvimento
+## 🛠️ Observabilidade, Testes & Ferramentas
 
-JavaScript • TypeScript • Node.js • NestJS • HTML • CSS
+Langfuse • Pytest • Git • GitHub • Jupyter Notebook • Google Colab
+
+## 📊 Dados, BI & Governança
+
+SQL • Pandas • Scikit-Learn • Power BI (DAX, Power Query) • Excel • ETL • Data Quality • LGPD
 
 ## 🗄️ Bancos de Dados
 
 MySQL • SQLite • DuckDB
 
-## 🛠️ Ferramentas
+## 💻 Desenvolvimento Web
 
-Git • GitHub • Jupyter Notebook • Google Colab
+HTML5 • CSS3 • JavaScript • Node.js
 
-## 📚 Atualmente estudando
+## 🎯 Foco Atual
 
-* Análise de Dados
-* SQL
-* Desenvolvimento Web
-* Inteligência Artificial e Machine Learning
+- Conclusão da Residência em Dados e IA (Deloitte, SENAI e Porto Digital) e da trilha de Análise de Dados (FAP)
+- Análise exploratória de dados (EDA), indicadores estatísticos e tratamento de bases com Python e SQL
+- Arquitetura de aplicações com LLMs, validação estruturada e observabilidade
+- Desenvolvimento de sistemas web no curso Técnico em Informática para Internet (SENAI)
 
 ## 🤝 Contatos
 
-<div style="display: flex; align-items: center; gap: 12px;">
   <a href="https://www.linkedin.com/in/andrezlucas/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="LinkedIn" />
   </a>
